@@ -31,7 +31,7 @@
         var w = words[el.getAttribute('data-k')];
         if (w) el.textContent = w;
       });
-      if (page && words[page]) document.title = 'White Cane — ' + words[page];
+      if (page && words[page]) document.title = 'Ottilia — ' + words[page];
     }
     // the links to the other pages keep the language
     Array.prototype.forEach.call(document.querySelectorAll('footer .nav a'), function (a) {

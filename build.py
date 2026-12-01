@@ -1,5 +1,5 @@
 """
-Builds the White Cane site: index.html (support), privacy.html and terms.html, each with
+Builds the Ottilia site: index.html (support), privacy.html and terms.html, each with
 every language of content/<lang>.py one below the other; lang.js shows the one the link
 (#de) or the browser asks for. Edit the content files, then:
 
@@ -96,8 +96,8 @@ def page(name, key, title_key, sections, others):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>White Cane — {title_key}</title>
-<meta name="description" content="White Cane: an aid for blind people on iPhone with LiDAR.">
+<title>Ottilia — {title_key}</title>
+<meta name="description" content="Ottilia: an aid for blind people on iPhone with LiDAR.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -107,7 +107,7 @@ def page(name, key, title_key, sections, others):
 <header>
   <div class="brand">
     <img src="icon.png" alt="">
-    <h1>White Cane</h1>
+    <h1>Ottilia</h1>
   </div>
   <p class="langs">
     <label for="lang"><span aria-hidden="true">🌐</span> <span data-k="language">Language</span></label>
@@ -123,7 +123,7 @@ def page(name, key, title_key, sections, others):
 
 <footer>
   <p class="nav">{nav}</p>
-  <p>White Cane · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+  <p>Ottilia · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </footer>
 </main>
 <script src="frame.js"></script>

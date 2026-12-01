@@ -4,9 +4,9 @@ T = {
     'skip': 'Skip to content',
     'index': {
         'support': 'Support',
-        'what_h': 'What White Cane does',
+        'what_h': 'What Ottilia does',
         'what': [
-            'White Cane describes the space in front of you using the iPhone\'s LiDAR and camera. It is made for blind and low-vision people, alongside the white cane or a guide dog.',
+            'Ottilia describes the space in front of you using the iPhone\'s LiDAR and camera. It is made for blind and low-vision people, alongside the white cane or a guide dog.',
             ('ul', [
                 '<strong>A cane of sound and vibration</strong> – the tone tells how far away the thing the phone points at is; vibration grows as you get closer.',
                 '<strong>Notice</strong> of a step down, stairs, a hole or a drop-off – each place once.',
@@ -29,21 +29,21 @@ T = {
         'req': 'An iPhone with the LiDAR Scanner: iPhone 12 Pro to 18 Pro, including the Pro Max models. The app does not work on other iPhones.',
         'faq_h': 'Questions',
         'faq': [
-            ('How do I change the language?', 'The app speaks the phone\'s language. To choose another, go to iOS Settings › White Cane › Language.'),
-            ('The app says it has no access to the camera.', 'Allow it in iOS Settings › White Cane › Camera.'),
+            ('How do I change the language?', 'The app speaks the phone\'s language. To choose another, go to iOS Settings › Ottilia › Language.'),
+            ('The app says it has no access to the camera.', 'Allow it in iOS Settings › Ottilia › Camera.'),
             ('The cane\'s tone lags.', 'Wireless headphones delay sound a little. Bone-conduction or wired headphones work better.'),
             ('The phone gets warm and the battery drains fast.', 'The camera and LiDAR run all the time. When you do not need the app, swipe down to pause it – that turns the camera off too. If the phone overheats, the app uses less power on its own and says so.'),
         ],
-        'notice': '<strong>Important:</strong> White Cane is an aid. It does not replace the white cane or a guide dog, and it may not notice every obstacle, step or hole – especially in the dark, in bright sunlight, at glass and with thin objects. Always rely on your cane and your own judgement as well.',
+        'notice': '<strong>Important:</strong> Ottilia is an aid. It does not replace the white cane or a guide dog, and it may not notice every obstacle, step or hole – especially in the dark, in bright sunlight, at glass and with thin objects. Always rely on your cane and your own judgement as well.',
         'docs_h': 'Documents',
         'contact_h': 'Contact',
         'contact': 'A bug, a question or an idea? Write to {email}.',
     },
     'privacy': {
         'title': 'Privacy Policy',
-        'meta': 'White Cane app · effective 1 December 2026 · contact: {email}',
+        'meta': 'Ottilia app · effective 1 December 2026 · contact: {email}',
         'sections': [
-            ('Summary', ['White Cane does not collect, store or transmit any personal data. It requires no registration or account and needs no internet connection to run. Everything the camera and LiDAR see is processed on the phone and sent nowhere.']),
+            ('Summary', ['Ottilia does not collect, store or transmit any personal data. It requires no registration or account and needs no internet connection to run. Everything the camera and LiDAR see is processed on the phone and sent nowhere.']),
             ('Camera and LiDAR', [
                 'The app uses the camera and the LiDAR Scanner to measure distances, recognise objects and surfaces, and read text. Images and depth are processed continuously in the phone\'s memory and discarded at once. The app does not store or transmit pictures, recognised objects or text it has read.',
                 'The app contains a hidden debugging tool meant for its developer. On explicit request it saves a short recording of depth and images on the phone; it leaves the phone only if the user shares it themselves. Normal use of the app never starts it.',
@@ -76,15 +76,15 @@ T = {
     },
     'terms': {
         'title': 'Terms of Use',
-        'meta': 'White Cane app · effective 1 December 2026 · contact: {email}',
+        'meta': 'Ottilia app · effective 1 December 2026 · contact: {email}',
         'sections': [
             ('Acceptance', ['By downloading and using the app you agree to these terms. If you do not agree, please do not use the app. Apple\'s standard App Store licence terms apply as well.']),
-            ('Purpose', ['White Cane is an assistive aid that uses the iPhone\'s LiDAR and camera to describe the space in front of the user: distances, objects, steps and text. It is made for blind and low-vision people, alongside their usual aids.']),
-            ('An aid, not a replacement', [('note', '<p><strong>White Cane does not replace the white cane, a guide dog or orientation and mobility training. It is not a medical device or a safety system.</strong></p><p>The app may not notice every obstacle, step, hole or other danger, and it can be wrong – especially in the dark, in bright sunlight, at glass, mirrors and thin or moving objects, when moving fast, or when the phone does not point ahead. Always use it together with your cane or dog and your own judgement, and follow the traffic rules.</p>')]),
+            ('Purpose', ['Ottilia is an assistive aid that uses the iPhone\'s LiDAR and camera to describe the space in front of the user: distances, objects, steps and text. It is made for blind and low-vision people, alongside their usual aids.']),
+            ('An aid, not a replacement', [('note', '<p><strong>Ottilia does not replace the white cane, a guide dog or orientation and mobility training. It is not a medical device or a safety system.</strong></p><p>The app may not notice every obstacle, step, hole or other danger, and it can be wrong – especially in the dark, in bright sunlight, at glass, mirrors and thin or moving objects, when moving fast, or when the phone does not point ahead. Always use it together with your cane or dog and your own judgement, and follow the traffic rules.</p>')]),
             ('Requirements', ['The app works only on iPhones with the LiDAR Scanner. It does not work on other devices.']),
             ('Voluntary tips', ['The app is free. Tips towards development are voluntary, unlock nothing, and the app works fully without them. Payments and any refunds follow the App Store\'s rules.']),
             ('Permitted use', ['You may use the app for your own needs. You may not redistribute, sell or modify it or its parts without the operator\'s consent, except where the licences in section 7 allow it.']),
-            ('Third-party software', ['The app contains components by other authors under their own licences (such as React Native and the RF-DETR object recognition model). Their list and licences are in the app\'s About screen and in iOS Settings › White Cane › Licences.']),
+            ('Third-party software', ['The app contains components by other authors under their own licences (such as React Native and the RF-DETR object recognition model). Their list and licences are in the app\'s About screen and in iOS Settings › Ottilia › Licences.']),
             ('Availability', ['The app is provided as is. The operator does not guarantee uninterrupted availability, error-free operation, accurate recognition, or continued development.']),
             ('Limitation of liability', ['To the extent permitted by law, the operator is not liable for injury or damage to property arising from use of the app, in particular from relying on what it says or on its not warning of something.']),
             ('Privacy', ['The app collects no personal data. See the <a href="privacy.html#en">privacy policy</a> for details.']),

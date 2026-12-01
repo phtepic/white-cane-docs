@@ -4,9 +4,9 @@ T = {
     "skip": "Salt la conținut",
     "index": {
         "support": "Asistență",
-        "what_h": "Ce face White Cane",
+        "what_h": "Ce face Ottilia",
         "what": [
-            "White Cane descrie spațiul din fața ta cu ajutorul LiDAR-ului și al camerei iPhone-ului. Este făcută pentru persoanele nevăzătoare și cu vedere slabă, ca o completare a bastonului alb sau a câinelui-ghid.",
+            "Ottilia descrie spațiul din fața ta cu ajutorul LiDAR-ului și al camerei iPhone-ului. Este făcută pentru persoanele nevăzătoare și cu vedere slabă, ca o completare a bastonului alb sau a câinelui-ghid.",
             ("ul", [
                 "<strong>Un baston din sunet și vibrații</strong> – tonul îți spune cât de departe este ceea ce indică telefonul; vibrația crește pe măsură ce te apropii.",
                 "<strong>Avertismente</strong> pentru o treaptă în jos, scări, o groapă sau o denivelare – o singură dată pentru fiecare loc.",
@@ -29,21 +29,21 @@ T = {
         "req": "Un iPhone cu scaner LiDAR: de la iPhone 12 Pro la 18 Pro, inclusiv modelele Pro Max. Pe alte iPhone-uri aplicația nu funcționează.",
         "faq_h": "Întrebări frecvente",
         "faq": [
-            ("Cum schimb limba?", "Aplicația vorbește limba telefonului. Alta o alegi în Configurări iOS › White Cane › Limbă."),
-            ("Aplicația spune că nu are acces la cameră.", "Permite accesul în Configurări iOS › White Cane › Cameră."),
+            ("Cum schimb limba?", "Aplicația vorbește limba telefonului. Alta o alegi în Configurări iOS › Ottilia › Limbă."),
+            ("Aplicația spune că nu are acces la cameră.", "Permite accesul în Configurări iOS › Ottilia › Cameră."),
             ("Tonul bastonului întârzie.", "Căștile wireless întârzie puțin sunetul. Căștile cu conducție osoasă sau cele cu fir sunt mai bune."),
             ("Telefonul se încălzește și se descarcă repede.", "Camera și LiDAR-ul funcționează tot timpul. Când nu ai nevoie de aplicație, pune-o pe pauză glisând în jos – asta oprește și camera. La supraîncălzire, aplicația își reduce singură consumul și te anunță."),
         ],
-        "notice": "<strong>Important:</strong> White Cane este un ajutor. Nu înlocuiește bastonul alb sau câinele-ghid și s-ar putea să nu observe orice obstacol, treaptă sau groapă – mai ales pe întuneric, în soare puternic, lângă sticlă și la obiecte subțiri. Bazează-te întotdeauna și pe baston și pe propria judecată.",
+        "notice": "<strong>Important:</strong> Ottilia este un ajutor. Nu înlocuiește bastonul alb sau câinele-ghid și s-ar putea să nu observe orice obstacol, treaptă sau groapă – mai ales pe întuneric, în soare puternic, lângă sticlă și la obiecte subțiri. Bazează-te întotdeauna și pe baston și pe propria judecată.",
         "docs_h": "Documente",
         "contact_h": "Contact",
         "contact": "O eroare, o întrebare sau o idee? Scrie la {email}.",
     },
     "privacy": {
         "title": "Politica de confidențialitate",
-        "meta": "Aplicația White Cane · în vigoare de la 1 decembrie 2026 · contact: {email}",
+        "meta": "Aplicația Ottilia · în vigoare de la 1 decembrie 2026 · contact: {email}",
         "sections": [
-            ("Pe scurt", ["White Cane nu colectează, nu stochează și nu transmite date personale. Nu necesită înregistrare sau cont și nu are nevoie de internet pentru a funcționa. Tot ce văd camera și LiDAR-ul este procesat pe telefon și nu este trimis nicăieri."]),
+            ("Pe scurt", ["Ottilia nu colectează, nu stochează și nu transmite date personale. Nu necesită înregistrare sau cont și nu are nevoie de internet pentru a funcționa. Tot ce văd camera și LiDAR-ul este procesat pe telefon și nu este trimis nicăieri."]),
             ("Camera și LiDAR", [
                 "Aplicația folosește camera și scanerul LiDAR pentru a măsura distanțe, a recunoaște obiecte și suprafețe și a citi text. Imaginea și adâncimea sunt procesate continuu în memoria telefonului și eliminate imediat. Aplicația nu stochează și nu transmite imagini, obiecte recunoscute sau text citit.",
                 "Aplicația conține un instrument ascuns de depanare destinat dezvoltatorului. La cerere explicită, acesta salvează pe telefon o scurtă înregistrare de adâncime și imagine; ea părăsește telefonul doar dacă utilizatorul o partajează singur. Utilizarea obișnuită a aplicației nu îl pornește niciodată.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Condiții de utilizare",
-        "meta": "Aplicația White Cane · în vigoare de la 1 decembrie 2026 · contact: {email}",
+        "meta": "Aplicația Ottilia · în vigoare de la 1 decembrie 2026 · contact: {email}",
         "sections": [
             ("Acceptare", ["Prin descărcarea și utilizarea aplicației sunteți de acord cu aceste condiții. Dacă nu sunteți de acord, nu folosiți aplicația. Se aplică și condițiile de licență standard ale App Store."]),
-            ("Scop", ["White Cane este un ajutor care, cu LiDAR-ul și camera iPhone-ului, descrie spațiul din fața utilizatorului: distanțe, obiecte, trepte și text. Este făcută pentru persoanele nevăzătoare și cu vedere slabă, ca o completare a mijloacelor lor obișnuite."]),
-            ("Un ajutor, nu un înlocuitor", [("note", "<p><strong>White Cane nu înlocuiește bastonul alb, câinele-ghid sau instruirea în orientare și mobilitate. Nu este un dispozitiv medical și nici un sistem de siguranță.</strong></p><p>Aplicația s-ar putea să nu observe orice obstacol, treaptă, groapă sau alt pericol și poate greși – mai ales pe întuneric, în soare puternic, lângă sticlă, oglinzi și obiecte subțiri sau în mișcare, la deplasări rapide sau când telefonul nu este îndreptat înainte. Folosiți-o întotdeauna împreună cu bastonul sau câinele și cu propria judecată și respectați regulile de circulație.</p>")]),
+            ("Scop", ["Ottilia este un ajutor care, cu LiDAR-ul și camera iPhone-ului, descrie spațiul din fața utilizatorului: distanțe, obiecte, trepte și text. Este făcută pentru persoanele nevăzătoare și cu vedere slabă, ca o completare a mijloacelor lor obișnuite."]),
+            ("Un ajutor, nu un înlocuitor", [("note", "<p><strong>Ottilia nu înlocuiește bastonul alb, câinele-ghid sau instruirea în orientare și mobilitate. Nu este un dispozitiv medical și nici un sistem de siguranță.</strong></p><p>Aplicația s-ar putea să nu observe orice obstacol, treaptă, groapă sau alt pericol și poate greși – mai ales pe întuneric, în soare puternic, lângă sticlă, oglinzi și obiecte subțiri sau în mișcare, la deplasări rapide sau când telefonul nu este îndreptat înainte. Folosiți-o întotdeauna împreună cu bastonul sau câinele și cu propria judecată și respectați regulile de circulație.</p>")]),
             ("Cerințe", ["Aplicația funcționează doar pe iPhone-uri cu scaner LiDAR. Pe alte dispozitive nu funcționează."]),
             ("Contribuții voluntare", ["Aplicația este gratuită. Contribuțiile pentru dezvoltare sunt voluntare, nu deblochează nimic, iar aplicația funcționează complet fără ele. Plățile și eventualele rambursări urmează regulile App Store."]),
             ("Utilizare permisă", ["Puteți folosi aplicația pentru nevoile proprii. Nu aveți voie să o redistribuiți, să o vindeți sau să o modificați, integral sau parțial, fără acordul operatorului, cu excepția cazurilor permise de licențele de la punctul 7."]),
-            ("Software terț", ["Aplicația conține componente ale altor autori, sub licențele lor proprii (de exemplu React Native și modelul de recunoaștere a obiectelor RF-DETR). Lista și licențele se găsesc în aplicație, pe ecranul Despre, și în Configurări iOS › White Cane › Licențe."]),
+            ("Software terț", ["Aplicația conține componente ale altor autori, sub licențele lor proprii (de exemplu React Native și modelul de recunoaștere a obiectelor RF-DETR). Lista și licențele se găsesc în aplicație, pe ecranul Despre, și în Configurări iOS › Ottilia › Licențe."]),
             ("Disponibilitate", ["Aplicația este oferită așa cum este. Operatorul nu garantează disponibilitatea neîntreruptă, funcționarea fără erori, precizia recunoașterii sau dezvoltarea ulterioară."]),
             ("Limitarea răspunderii", ["În măsura permisă de lege, operatorul nu răspunde pentru vătămări corporale sau pagube materiale legate de utilizarea aplicației, în special pentru cele cauzate de încrederea în mesajele ei sau de faptul că nu a avertizat despre ceva."]),
             ("Confidențialitate", ["Aplicația nu colectează date personale. Detalii în <a href=\"privacy.html#ro\">politica de confidențialitate</a>."]),

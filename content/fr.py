@@ -4,9 +4,9 @@ T = {
     "skip": "Aller au contenu",
     "index": {
         "support": "Assistance",
-        "what_h": "Ce que fait White Cane",
+        "what_h": "Ce que fait Ottilia",
         "what": [
-            "White Cane décrit l’espace devant vous grâce au LiDAR et à l’appareil photo de l’iPhone. L’app s’adresse aux personnes aveugles et malvoyantes, en complément de la canne blanche ou du chien guide.",
+            "Ottilia décrit l’espace devant vous grâce au LiDAR et à l’appareil photo de l’iPhone. L’app s’adresse aux personnes aveugles et malvoyantes, en complément de la canne blanche ou du chien guide.",
             ("ul", [
                 "<strong>Une canne de son et de vibrations</strong> – le son indique à quelle distance se trouve ce que vise le téléphone ; la vibration augmente à mesure que vous approchez.",
                 "<strong>Alertes</strong> en cas de marche descendante, d’escalier, de trou ou de dénivelé – une seule fois par endroit.",
@@ -29,21 +29,21 @@ T = {
         "req": "Un iPhone avec scanner LiDAR : de l’iPhone 12 Pro à l’iPhone 18 Pro, modèles Pro Max compris. L’app ne fonctionne pas sur les autres iPhone.",
         "faq_h": "Questions fréquentes",
         "faq": [
-            ("Comment changer de langue ?", "L’app parle la langue du téléphone. Pour en choisir une autre : Réglages iOS › White Cane › Langue."),
-            ("L’app dit qu’elle n’a pas accès à l’appareil photo.", "Autorisez-le dans Réglages iOS › White Cane › Appareil photo."),
+            ("Comment changer de langue ?", "L’app parle la langue du téléphone. Pour en choisir une autre : Réglages iOS › Ottilia › Langue."),
+            ("L’app dit qu’elle n’a pas accès à l’appareil photo.", "Autorisez-le dans Réglages iOS › Ottilia › Appareil photo."),
             ("Le son de la canne est en retard.", "Les écouteurs sans fil retardent un peu le son. Les écouteurs à conduction osseuse ou filaires conviennent mieux."),
             ("Le téléphone chauffe et la batterie se vide vite.", "L’appareil photo et le LiDAR fonctionnent en permanence. Quand vous n’avez pas besoin de l’app, mettez-la en pause en balayant vers le bas – cela éteint aussi l’appareil photo. En cas de surchauffe, l’app réduit d’elle-même sa consommation et l’annonce."),
         ],
-        "notice": "<strong>Important :</strong> White Cane est une aide. Elle ne remplace ni la canne blanche ni le chien guide et peut ne pas détecter chaque obstacle, marche ou trou – surtout dans l’obscurité, en plein soleil, devant du verre et avec des objets fins. Fiez-vous toujours aussi à votre canne et à votre propre jugement.",
+        "notice": "<strong>Important :</strong> Ottilia est une aide. Elle ne remplace ni la canne blanche ni le chien guide et peut ne pas détecter chaque obstacle, marche ou trou – surtout dans l’obscurité, en plein soleil, devant du verre et avec des objets fins. Fiez-vous toujours aussi à votre canne et à votre propre jugement.",
         "docs_h": "Documents",
         "contact_h": "Contact",
         "contact": "Un bug, une question ou une idée ? Écrivez à {email}.",
     },
     "privacy": {
         "title": "Politique de confidentialité",
-        "meta": "App White Cane · en vigueur à partir du 1er décembre 2026 · contact : {email}",
+        "meta": "App Ottilia · en vigueur à partir du 1er décembre 2026 · contact : {email}",
         "sections": [
-            ("En bref", ["White Cane ne collecte, ne stocke ni ne transmet aucune donnée personnelle. Elle ne nécessite ni inscription ni compte, et n’a pas besoin d’Internet pour fonctionner. Tout ce que voient l’appareil photo et le LiDAR est traité sur le téléphone et n’est envoyé nulle part."]),
+            ("En bref", ["Ottilia ne collecte, ne stocke ni ne transmet aucune donnée personnelle. Elle ne nécessite ni inscription ni compte, et n’a pas besoin d’Internet pour fonctionner. Tout ce que voient l’appareil photo et le LiDAR est traité sur le téléphone et n’est envoyé nulle part."]),
             ("Appareil photo et LiDAR", [
                 "L’app utilise l’appareil photo et le scanner LiDAR pour mesurer les distances, reconnaître les objets et les surfaces, et lire du texte. L’image et la profondeur sont traitées en continu dans la mémoire du téléphone puis aussitôt supprimées. L’app ne stocke ni ne transmet d’images, d’objets reconnus ou de textes lus.",
                 "L’app contient un outil de débogage caché destiné à son développeur. Sur demande explicite, il enregistre sur le téléphone une courte séquence de profondeur et d’image ; elle ne quitte le téléphone que si l’utilisateur la partage lui-même. L’utilisation normale de l’app ne le lance jamais.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Conditions d’utilisation",
-        "meta": "App White Cane · en vigueur à partir du 1er décembre 2026 · contact : {email}",
+        "meta": "App Ottilia · en vigueur à partir du 1er décembre 2026 · contact : {email}",
         "sections": [
             ("Acceptation", ["En téléchargeant et en utilisant l’app, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas l’app. Les conditions de licence standard de l’App Store s’appliquent également."]),
-            ("Objet", ["White Cane est une aide qui, grâce au LiDAR et à l’appareil photo de l’iPhone, décrit l’espace devant l’utilisateur : distances, objets, marches et texte. Elle s’adresse aux personnes aveugles et malvoyantes, en complément de leurs aides habituelles."]),
-            ("Une aide, pas un substitut", [("note", "<p><strong>White Cane ne remplace ni la canne blanche, ni le chien guide, ni une formation en locomotion. Ce n’est ni un dispositif médical ni un système de sécurité.</strong></p><p>L’app peut ne pas détecter chaque obstacle, marche, trou ou autre danger, et elle peut se tromper – notamment dans l’obscurité, en plein soleil, devant du verre, des miroirs et des objets fins ou en mouvement, lors de déplacements rapides ou lorsque le téléphone n’est pas dirigé vers l’avant. Utilisez-la toujours avec votre canne ou votre chien et votre propre jugement, et respectez le code de la route.</p>")]),
+            ("Objet", ["Ottilia est une aide qui, grâce au LiDAR et à l’appareil photo de l’iPhone, décrit l’espace devant l’utilisateur : distances, objets, marches et texte. Elle s’adresse aux personnes aveugles et malvoyantes, en complément de leurs aides habituelles."]),
+            ("Une aide, pas un substitut", [("note", "<p><strong>Ottilia ne remplace ni la canne blanche, ni le chien guide, ni une formation en locomotion. Ce n’est ni un dispositif médical ni un système de sécurité.</strong></p><p>L’app peut ne pas détecter chaque obstacle, marche, trou ou autre danger, et elle peut se tromper – notamment dans l’obscurité, en plein soleil, devant du verre, des miroirs et des objets fins ou en mouvement, lors de déplacements rapides ou lorsque le téléphone n’est pas dirigé vers l’avant. Utilisez-la toujours avec votre canne ou votre chien et votre propre jugement, et respectez le code de la route.</p>")]),
             ("Configuration requise", ["L’app fonctionne uniquement sur les iPhone équipés d’un scanner LiDAR. Elle ne fonctionne pas sur les autres appareils."]),
             ("Dons volontaires", ["L’app est gratuite. Les dons pour le développement sont volontaires, ne débloquent rien, et l’app fonctionne pleinement sans eux. Les paiements et les éventuels remboursements suivent les règles de l’App Store."]),
             ("Utilisation autorisée", ["Vous pouvez utiliser l’app pour vos propres besoins. Vous ne pouvez pas la redistribuer, la vendre ou la modifier, en tout ou en partie, sans l’accord de l’exploitant, sauf si les licences mentionnées au point 7 le permettent."]),
-            ("Logiciels tiers", ["L’app contient des composants d’autres auteurs sous leurs propres licences (comme React Native et le modèle de reconnaissance d’objets RF-DETR). Leur liste et leurs licences se trouvent dans l’app, sur l’écran À propos, et dans Réglages iOS › White Cane › Licences."]),
+            ("Logiciels tiers", ["L’app contient des composants d’autres auteurs sous leurs propres licences (comme React Native et le modèle de reconnaissance d’objets RF-DETR). Leur liste et leurs licences se trouvent dans l’app, sur l’écran À propos, et dans Réglages iOS › Ottilia › Licences."]),
             ("Disponibilité", ["L’app est fournie en l’état. L’exploitant ne garantit ni une disponibilité continue, ni un fonctionnement sans erreur, ni l’exactitude de la reconnaissance, ni la poursuite du développement."]),
             ("Limitation de responsabilité", ["Dans les limites permises par la loi, l’exploitant n’est pas responsable des dommages corporels ou matériels liés à l’utilisation de l’app, notamment du fait de s’être fié à ses annonces ou de l’absence d’un avertissement."]),
             ("Confidentialité", ["L’app ne collecte aucune donnée personnelle. Pour plus de détails, voir la <a href=\"privacy.html#fr\">politique de confidentialité</a>."]),

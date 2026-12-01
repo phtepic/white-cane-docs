@@ -4,9 +4,9 @@ T = {
     "skip": "Siirry sisältöön",
     "index": {
         "support": "Tuki",
-        "what_h": "Mitä White Cane tekee",
+        "what_h": "Mitä Ottilia tekee",
         "what": [
-            "White Cane kuvailee edessäsi olevaa tilaa iPhonen LiDARin ja kameran avulla. Sovellus on tehty sokeille ja heikkonäköisille valkoisen kepin tai opaskoiran tueksi.",
+            "Ottilia kuvailee edessäsi olevaa tilaa iPhonen LiDARin ja kameran avulla. Sovellus on tehty sokeille ja heikkonäköisille valkoisen kepin tai opaskoiran tueksi.",
             ("ul", [
                 "<strong>Äänestä ja värinästä tehty keppi</strong> – ääni kertoo, kuinka kaukana on se, mihin puhelin osoittaa; värinä voimistuu, kun lähestyt.",
                 "<strong>Varoitukset</strong> alaspäin menevästä askelmasta, portaista, kuopasta tai pudotuksesta – kerran kustakin paikasta.",
@@ -29,21 +29,21 @@ T = {
         "req": "iPhone, jossa on LiDAR-skanneri: iPhone 12 Pro – 18 Pro, myös Pro Max -mallit. Muissa iPhoneissa sovellus ei toimi.",
         "faq_h": "Usein kysyttyä",
         "faq": [
-            ("Miten vaihdan kielen?", "Sovellus puhuu puhelimen kieltä. Toisen kielen voit valita kohdassa iOS:n Asetukset › White Cane › Kieli."),
-            ("Sovellus sanoo, ettei sillä ole pääsyä kameraan.", "Salli pääsy kohdassa iOS:n Asetukset › White Cane › Kamera."),
+            ("Miten vaihdan kielen?", "Sovellus puhuu puhelimen kieltä. Toisen kielen voit valita kohdassa iOS:n Asetukset › Ottilia › Kieli."),
+            ("Sovellus sanoo, ettei sillä ole pääsyä kameraan.", "Salli pääsy kohdassa iOS:n Asetukset › Ottilia › Kamera."),
             ("Kepin ääni tulee viiveellä.", "Langattomat kuulokkeet viivästävät ääntä hieman. Luujohtokuulokkeet tai langalliset kuulokkeet toimivat paremmin."),
             ("Puhelin lämpenee ja akku tyhjenee nopeasti.", "Kamera ja LiDAR ovat koko ajan käynnissä. Kun et tarvitse sovellusta, keskeytä se pyyhkäisemällä alas – myös kamera sammuu. Ylikuumentuessa sovellus vähentää itse tehoa ja kertoo siitä."),
         ],
-        "notice": "<strong>Tärkeää:</strong> White Cane on apuväline. Se ei korvaa valkoista keppiä tai opaskoiraa, eikä se välttämättä huomaa jokaista estettä, askelmaa tai kuoppaa – etenkään pimeässä, kirkkaassa auringossa, lasin lähellä tai ohuiden esineiden kohdalla. Luota aina myös keppiisi ja omaan harkintaasi.",
+        "notice": "<strong>Tärkeää:</strong> Ottilia on apuväline. Se ei korvaa valkoista keppiä tai opaskoiraa, eikä se välttämättä huomaa jokaista estettä, askelmaa tai kuoppaa – etenkään pimeässä, kirkkaassa auringossa, lasin lähellä tai ohuiden esineiden kohdalla. Luota aina myös keppiisi ja omaan harkintaasi.",
         "docs_h": "Asiakirjat",
         "contact_h": "Yhteystiedot",
         "contact": "Virhe, kysymys tai idea? Kirjoita osoitteeseen {email}.",
     },
     "privacy": {
         "title": "Tietosuojakäytäntö",
-        "meta": "White Cane -sovellus · voimassa 1.12.2026 alkaen · yhteystiedot: {email}",
+        "meta": "Ottilia-sovellus · voimassa 1.12.2026 alkaen · yhteystiedot: {email}",
         "sections": [
-            ("Yhteenveto", ["White Cane ei kerää, tallenna eikä lähetä henkilötietoja. Se ei vaadi rekisteröitymistä eikä tiliä, eikä se tarvitse internetiä toimiakseen. Kaikki, mitä kamera ja LiDAR näkevät, käsitellään puhelimessa eikä sitä lähetetä minnekään."]),
+            ("Yhteenveto", ["Ottilia ei kerää, tallenna eikä lähetä henkilötietoja. Se ei vaadi rekisteröitymistä eikä tiliä, eikä se tarvitse internetiä toimiakseen. Kaikki, mitä kamera ja LiDAR näkevät, käsitellään puhelimessa eikä sitä lähetetä minnekään."]),
             ("Kamera ja LiDAR", [
                 "Sovellus käyttää kameraa ja LiDAR-skanneria etäisyyksien mittaamiseen, esineiden ja pintojen tunnistamiseen ja tekstin lukemiseen. Kuva ja syvyys käsitellään jatkuvasti puhelimen muistissa ja hylätään heti. Sovellus ei tallenna eikä lähetä kuvia, tunnistettuja esineitä eikä luettua tekstiä.",
                 "Sovelluksessa on kehittäjälle tarkoitettu piilotettu vianetsintätyökalu. Erillisestä käskystä se tallentaa puhelimeen lyhyen syvyys- ja kuvatallenteen; tallenne lähtee puhelimesta vain, jos käyttäjä itse jakaa sen. Sovelluksen tavallinen käyttö ei koskaan käynnistä sitä.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Käyttöehdot",
-        "meta": "White Cane -sovellus · voimassa 1.12.2026 alkaen · yhteystiedot: {email}",
+        "meta": "Ottilia-sovellus · voimassa 1.12.2026 alkaen · yhteystiedot: {email}",
         "sections": [
             ("Hyväksyminen", ["Lataamalla ja käyttämällä sovellusta hyväksyt nämä ehdot. Jos et hyväksy niitä, älä käytä sovellusta. Lisäksi sovelletaan App Storen vakiolisenssiehtoja."]),
-            ("Tarkoitus", ["White Cane on apuväline, joka kuvailee iPhonen LiDARin ja kameran avulla käyttäjän edessä olevaa tilaa: etäisyyksiä, esineitä, askelmia ja tekstiä. Se on tehty sokeille ja heikkonäköisille heidän tavallisten apuvälineidensä tueksi."]),
-            ("Apuväline, ei korvike", [("note", "<p><strong>White Cane ei korvaa valkoista keppiä, opaskoiraa eikä liikkumistaidon ohjausta. Se ei ole lääkinnällinen laite eikä turvajärjestelmä.</strong></p><p>Sovellus ei välttämättä huomaa jokaista estettä, askelmaa, kuoppaa tai muuta vaaraa, ja se voi erehtyä – etenkin pimeässä, kirkkaassa auringossa, lasin, peilien ja ohuiden tai liikkuvien esineiden kohdalla, nopeasti liikuttaessa tai kun puhelin ei osoita eteenpäin. Käytä sitä aina yhdessä kepin tai koiran ja oman harkintasi kanssa ja noudata liikennesääntöjä.</p>")]),
+            ("Tarkoitus", ["Ottilia on apuväline, joka kuvailee iPhonen LiDARin ja kameran avulla käyttäjän edessä olevaa tilaa: etäisyyksiä, esineitä, askelmia ja tekstiä. Se on tehty sokeille ja heikkonäköisille heidän tavallisten apuvälineidensä tueksi."]),
+            ("Apuväline, ei korvike", [("note", "<p><strong>Ottilia ei korvaa valkoista keppiä, opaskoiraa eikä liikkumistaidon ohjausta. Se ei ole lääkinnällinen laite eikä turvajärjestelmä.</strong></p><p>Sovellus ei välttämättä huomaa jokaista estettä, askelmaa, kuoppaa tai muuta vaaraa, ja se voi erehtyä – etenkin pimeässä, kirkkaassa auringossa, lasin, peilien ja ohuiden tai liikkuvien esineiden kohdalla, nopeasti liikuttaessa tai kun puhelin ei osoita eteenpäin. Käytä sitä aina yhdessä kepin tai koiran ja oman harkintasi kanssa ja noudata liikennesääntöjä.</p>")]),
             ("Vaatimukset", ["Sovellus toimii vain iPhoneissa, joissa on LiDAR-skanneri. Muissa laitteissa se ei toimi."]),
             ("Vapaaehtoinen tuki", ["Sovellus on ilmainen. Kehityksen tukeminen on vapaaehtoista, se ei avaa mitään, ja sovellus toimii täysin ilman sitä. Maksuihin ja mahdollisiin palautuksiin sovelletaan App Storen sääntöjä."]),
             ("Sallittu käyttö", ["Saat käyttää sovellusta omiin tarpeisiisi. Et saa levittää, myydä tai muokata sitä tai sen osia ilman ylläpitäjän suostumusta, ellei kohdassa 7 mainituissa lisensseissä sallita sitä."]),
-            ("Kolmansien osapuolten ohjelmistot", ["Sovelluksessa on muiden tekijöiden osia heidän omilla lisensseillään (esimerkiksi React Native ja esineentunnistusmalli RF-DETR). Luettelo ja lisenssit löytyvät sovelluksen Tietoja-näytöltä ja kohdasta iOS:n Asetukset › White Cane › Lisenssit."]),
+            ("Kolmansien osapuolten ohjelmistot", ["Sovelluksessa on muiden tekijöiden osia heidän omilla lisensseillään (esimerkiksi React Native ja esineentunnistusmalli RF-DETR). Luettelo ja lisenssit löytyvät sovelluksen Tietoja-näytöltä ja kohdasta iOS:n Asetukset › Ottilia › Lisenssit."]),
             ("Saatavuus", ["Sovellus tarjotaan sellaisenaan. Ylläpitäjä ei takaa keskeytyksetöntä saatavuutta, virheetöntä toimintaa, tunnistuksen tarkkuutta eikä jatkokehitystä."]),
             ("Vastuunrajoitus", ["Lain sallimissa rajoissa ylläpitäjä ei vastaa sovelluksen käyttöön liittyvistä henkilö- tai esinevahingoista, erityisesti vahingoista, jotka johtuvat sen ilmoituksiin luottamisesta tai siitä, ettei se varoittanut jostakin."]),
             ("Tietosuoja", ["Sovellus ei kerää henkilötietoja. Lisätietoja <a href=\"privacy.html#fi\">tietosuojakäytännössä</a>."]),

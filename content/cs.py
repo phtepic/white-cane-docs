@@ -4,9 +4,9 @@ T = {
     'skip': 'Přeskočit na obsah',
     'index': {
         'support': 'Podpora',
-        'what_h': 'Co White Cane dělá',
+        'what_h': 'Co Ottilia dělá',
         'what': [
-            'White Cane popisuje prostor před tebou pomocí LiDARu a kamery iPhonu. Je určená nevidomým a slabozrakým jako doplněk k bílé holi nebo vodicímu psovi.',
+            'Ottilia popisuje prostor před tebou pomocí LiDARu a kamery iPhonu. Je určená nevidomým a slabozrakým jako doplněk k bílé holi nebo vodicímu psovi.',
             ('ul', [
                 '<strong>Hůl ze zvuku a vibrací</strong> – tón říká, jak daleko je to, na co telefon míří, vibrace sílí, když se k něčemu blížíš.',
                 '<strong>Upozornění</strong> na schod dolů, schody, díru nebo sráz – každé místo jednou.',
@@ -29,21 +29,21 @@ T = {
         'req': 'iPhone se skenerem LiDAR: iPhone 12 Pro až 18 Pro včetně verzí Pro Max. Na ostatních iPhonech aplikace nefunguje.',
         'faq_h': 'Časté otázky',
         'faq': [
-            ('Jak změním jazyk?', 'Aplikace mluví jazykem telefonu. Jiný jazyk zvolíš v Nastavení iOS › White Cane › Jazyk.'),
-            ('Aplikace říká, že nemá přístup ke kameře.', 'Povol ho v Nastavení iOS › White Cane › Kamera.'),
+            ('Jak změním jazyk?', 'Aplikace mluví jazykem telefonu. Jiný jazyk zvolíš v Nastavení iOS › Ottilia › Jazyk.'),
+            ('Aplikace říká, že nemá přístup ke kameře.', 'Povol ho v Nastavení iOS › Ottilia › Kamera.'),
             ('Tón hole se zpožďuje.', 'Bezdrátová sluchátka zvuk trochu zpožďují. Lepší jsou kostní nebo drátová sluchátka.'),
             ('Telefon se hřeje a rychle vybíjí.', 'Kamera a LiDAR běží pořád. Když aplikaci nepotřebuješ, přejetím dolů ji pozastav – vypne i kameru. Při přehřátí aplikace sama ubere výkon a řekne to.'),
         ],
-        'notice': '<strong>Důležité:</strong> White Cane je pomůcka. Nenahrazuje bílou hůl ani vodicího psa a nemusí rozpoznat každou překážku, schod nebo díru – zvlášť ve tmě, na prudkém slunci, u skla a u tenkých předmětů. Vždy se spoléhej i na hůl a vlastní úsudek.',
+        'notice': '<strong>Důležité:</strong> Ottilia je pomůcka. Nenahrazuje bílou hůl ani vodicího psa a nemusí rozpoznat každou překážku, schod nebo díru – zvlášť ve tmě, na prudkém slunci, u skla a u tenkých předmětů. Vždy se spoléhej i na hůl a vlastní úsudek.',
         'docs_h': 'Dokumenty',
         'contact_h': 'Kontakt',
         'contact': 'Chyba, dotaz nebo nápad na vylepšení? Napiš na {email}.',
     },
     'privacy': {
         'title': 'Zásady ochrany osobních údajů',
-        'meta': 'Aplikace White Cane · účinné od 1. prosince 2026 · kontakt: {email}',
+        'meta': 'Aplikace Ottilia · účinné od 1. prosince 2026 · kontakt: {email}',
         'sections': [
-            ('Shrnutí', ['White Cane nesbírá, neukládá ani neodesílá žádné osobní údaje. Nevyžaduje registraci ani účet a ke svému běhu nepotřebuje internet. Vše, co vidí kamera a LiDAR, se zpracuje přímo v telefonu a nikam se neposílá.']),
+            ('Shrnutí', ['Ottilia nesbírá, neukládá ani neodesílá žádné osobní údaje. Nevyžaduje registraci ani účet a ke svému běhu nepotřebuje internet. Vše, co vidí kamera a LiDAR, se zpracuje přímo v telefonu a nikam se neposílá.']),
             ('Kamera a LiDAR', [
                 'Aplikace používá kameru a skener LiDAR, aby změřila vzdálenosti, rozpoznala předměty a povrchy a přečetla text. Obraz i hloubka se zpracovávají průběžně v paměti telefonu a hned se zahazují. Aplikace snímky, rozpoznané předměty ani přečtený text neukládá a neodesílá.',
                 'Aplikace obsahuje skrytý nástroj pro ladění určený vývojáři. Ten na výslovný pokyn uloží do telefonu krátký záznam hloubky a obrazu; z telefonu odejde jen tehdy, když ho uživatel sám sdílí. Běžné používání aplikace ho nespouští.',
@@ -76,15 +76,15 @@ T = {
     },
     'terms': {
         'title': 'Podmínky užití',
-        'meta': 'Aplikace White Cane · účinné od 1. prosince 2026 · kontakt: {email}',
+        'meta': 'Aplikace Ottilia · účinné od 1. prosince 2026 · kontakt: {email}',
         'sections': [
             ('Souhlas s podmínkami', ['Stažením a používáním aplikace vyjadřujete souhlas s těmito podmínkami. Pokud s nimi nesouhlasíte, aplikaci nepoužívejte. Vedle nich platí standardní licenční podmínky App Store.']),
-            ('K čemu aplikace slouží', ['White Cane je asistivní pomůcka, která pomocí LiDARu a kamery iPhonu popisuje prostor před uživatelem: vzdálenosti, předměty, schody a text. Je určená nevidomým a slabozrakým jako doplněk k jejich obvyklým pomůckám.']),
-            ('Pomůcka, ne náhrada', [('note', '<p><strong>White Cane nenahrazuje bílou hůl, vodicího psa ani výcvik prostorové orientace. Není zdravotnickým prostředkem ani bezpečnostním systémem.</strong></p><p>Aplikace nemusí rozpoznat každou překážku, schod, díru nebo jiné nebezpečí a může se mýlit – zejména ve tmě, na prudkém slunci, u skla, zrcadel a tenkých nebo pohybujících se předmětů, při rychlém pohybu, nebo když telefon nemíří dopředu. Používejte ji vždy spolu s holí nebo psem a vlastním úsudkem a dodržujte pravidla silničního provozu.</p>')]),
+            ('K čemu aplikace slouží', ['Ottilia je asistivní pomůcka, která pomocí LiDARu a kamery iPhonu popisuje prostor před uživatelem: vzdálenosti, předměty, schody a text. Je určená nevidomým a slabozrakým jako doplněk k jejich obvyklým pomůckám.']),
+            ('Pomůcka, ne náhrada', [('note', '<p><strong>Ottilia nenahrazuje bílou hůl, vodicího psa ani výcvik prostorové orientace. Není zdravotnickým prostředkem ani bezpečnostním systémem.</strong></p><p>Aplikace nemusí rozpoznat každou překážku, schod, díru nebo jiné nebezpečí a může se mýlit – zejména ve tmě, na prudkém slunci, u skla, zrcadel a tenkých nebo pohybujících se předmětů, při rychlém pohybu, nebo když telefon nemíří dopředu. Používejte ji vždy spolu s holí nebo psem a vlastním úsudkem a dodržujte pravidla silničního provozu.</p>')]),
             ('Požadavky', ['Aplikace funguje jen na iPhonech se skenerem LiDAR. Na ostatních zařízeních nefunguje.']),
             ('Dobrovolné příspěvky', ['Aplikace je zdarma. Příspěvky na vývoj jsou dobrovolné, nic neodemykají a aplikace bez nich funguje v plném rozsahu. Platby a jejich případné vrácení se řídí pravidly App Store.']),
             ('Rozsah užití', ['Aplikaci smíte používat pro vlastní potřebu. Nesmíte ji ani její části dále šířit, prodávat nebo upravovat bez souhlasu provozovatele, pokud to nedovolují licence uvedené v bodě 7.']),
-            ('Software třetích stran', ['Aplikace obsahuje součásti jiných autorů pod vlastními licencemi (například React Native a model rozpoznávání předmětů RF-DETR). Jejich seznam a licence najdete v aplikaci na obrazovce O aplikaci a v Nastavení iOS › White Cane › Licence.']),
+            ('Software třetích stran', ['Aplikace obsahuje součásti jiných autorů pod vlastními licencemi (například React Native a model rozpoznávání předmětů RF-DETR). Jejich seznam a licence najdete v aplikaci na obrazovce O aplikaci a v Nastavení iOS › Ottilia › Licence.']),
             ('Dostupnost', ['Aplikace je poskytována ve stavu, v jakém je. Provozovatel nezaručuje nepřetržitou dostupnost, bezchybný běh, přesnost rozpoznávání ani to, že bude aplikace nadále rozvíjena.']),
             ('Omezení odpovědnosti', ['V rozsahu, který připouští právní řád, provozovatel neodpovídá za škodu na zdraví nebo majetku vzniklou v souvislosti s používáním aplikace, zejména za škodu způsobenou spoléháním se na její hlášení nebo na to, že na něco neupozornila.']),
             ('Ochrana osobních údajů', ['Aplikace nesbírá žádné osobní údaje. Podrobnosti najdete v <a href="privacy.html#cs">zásadách ochrany osobních údajů</a>.']),

@@ -4,9 +4,9 @@ T = {
     "skip": "Zum Inhalt springen",
     "index": {
         "support": "Hilfe",
-        "what_h": "Was White Cane macht",
+        "what_h": "Was Ottilia macht",
         "what": [
-            "White Cane beschreibt den Raum vor dir mit dem LiDAR und der Kamera des iPhone. Die App ist für blinde und sehbehinderte Menschen gedacht – als Ergänzung zum Langstock oder Blindenführhund.",
+            "Ottilia beschreibt den Raum vor dir mit dem LiDAR und der Kamera des iPhone. Die App ist für blinde und sehbehinderte Menschen gedacht – als Ergänzung zum Langstock oder Blindenführhund.",
             ("ul", [
                 "<strong>Ein Stock aus Ton und Vibration</strong> – der Ton sagt, wie weit das entfernt ist, worauf das Telefon zeigt; die Vibration wird stärker, je näher du kommst.",
                 "<strong>Hinweise</strong> auf eine Stufe nach unten, Treppen, ein Loch oder eine Kante – an jeder Stelle einmal.",
@@ -29,21 +29,21 @@ T = {
         "req": "Ein iPhone mit LiDAR-Scanner: iPhone 12 Pro bis 18 Pro, einschließlich der Pro-Max-Modelle. Auf anderen iPhones funktioniert die App nicht.",
         "faq_h": "Häufige Fragen",
         "faq": [
-            ("Wie ändere ich die Sprache?", "Die App spricht die Sprache des Telefons. Eine andere wählst du unter iOS-Einstellungen › White Cane › Sprache."),
-            ("Die App sagt, sie hat keinen Zugriff auf die Kamera.", "Erlaube ihn unter iOS-Einstellungen › White Cane › Kamera."),
+            ("Wie ändere ich die Sprache?", "Die App spricht die Sprache des Telefons. Eine andere wählst du unter iOS-Einstellungen › Ottilia › Sprache."),
+            ("Die App sagt, sie hat keinen Zugriff auf die Kamera.", "Erlaube ihn unter iOS-Einstellungen › Ottilia › Kamera."),
             ("Der Ton des Stocks kommt verzögert.", "Kabellose Kopfhörer verzögern den Ton etwas. Knochenschall- oder kabelgebundene Kopfhörer sind besser."),
             ("Das Telefon wird warm und der Akku leert sich schnell.", "Kamera und LiDAR laufen ständig. Wenn du die App nicht brauchst, pausiere sie mit Wischen nach unten – das schaltet auch die Kamera aus. Bei Überhitzung drosselt die App sich selbst und sagt es."),
         ],
-        "notice": "<strong>Wichtig:</strong> White Cane ist ein Hilfsmittel. Es ersetzt weder den Langstock noch den Blindenführhund und erkennt möglicherweise nicht jedes Hindernis, jede Stufe oder jedes Loch – besonders im Dunkeln, bei grellem Sonnenlicht, an Glas und bei dünnen Gegenständen. Verlass dich immer auch auf deinen Stock und dein eigenes Urteil.",
+        "notice": "<strong>Wichtig:</strong> Ottilia ist ein Hilfsmittel. Es ersetzt weder den Langstock noch den Blindenführhund und erkennt möglicherweise nicht jedes Hindernis, jede Stufe oder jedes Loch – besonders im Dunkeln, bei grellem Sonnenlicht, an Glas und bei dünnen Gegenständen. Verlass dich immer auch auf deinen Stock und dein eigenes Urteil.",
         "docs_h": "Dokumente",
         "contact_h": "Kontakt",
         "contact": "Ein Fehler, eine Frage oder eine Idee? Schreib an {email}.",
     },
     "privacy": {
         "title": "Datenschutzerklärung",
-        "meta": "App White Cane · gültig ab 1. Dezember 2026 · Kontakt: {email}",
+        "meta": "App Ottilia · gültig ab 1. Dezember 2026 · Kontakt: {email}",
         "sections": [
-            ("Zusammenfassung", ["White Cane erhebt, speichert und übermittelt keine personenbezogenen Daten. Die App erfordert keine Registrierung und kein Konto und braucht zum Betrieb kein Internet. Alles, was Kamera und LiDAR sehen, wird auf dem Telefon verarbeitet und nirgendwohin gesendet."]),
+            ("Zusammenfassung", ["Ottilia erhebt, speichert und übermittelt keine personenbezogenen Daten. Die App erfordert keine Registrierung und kein Konto und braucht zum Betrieb kein Internet. Alles, was Kamera und LiDAR sehen, wird auf dem Telefon verarbeitet und nirgendwohin gesendet."]),
             ("Kamera und LiDAR", [
                 "Die App nutzt die Kamera und den LiDAR-Scanner, um Entfernungen zu messen, Gegenstände und Flächen zu erkennen und Text zu lesen. Bild und Tiefe werden laufend im Speicher des Telefons verarbeitet und sofort verworfen. Die App speichert oder übermittelt keine Bilder, erkannten Gegenstände oder gelesenen Texte.",
                 "Die App enthält ein verborgenes Diagnosewerkzeug für den Entwickler. Auf ausdrückliche Anweisung speichert es eine kurze Aufnahme von Tiefe und Bild auf dem Telefon; sie verlässt das Telefon nur, wenn die Person sie selbst teilt. Die normale Nutzung der App startet es nie.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Nutzungsbedingungen",
-        "meta": "App White Cane · gültig ab 1. Dezember 2026 · Kontakt: {email}",
+        "meta": "App Ottilia · gültig ab 1. Dezember 2026 · Kontakt: {email}",
         "sections": [
             ("Zustimmung", ["Mit dem Herunterladen und Nutzen der App stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, nutze die App bitte nicht. Zusätzlich gelten die Standard-Lizenzbedingungen des App Store."]),
-            ("Zweck", ["White Cane ist ein Hilfsmittel, das mit LiDAR und Kamera des iPhone den Raum vor der Person beschreibt: Entfernungen, Gegenstände, Stufen und Text. Es ist für blinde und sehbehinderte Menschen als Ergänzung zu ihren üblichen Hilfsmitteln gedacht."]),
-            ("Ein Hilfsmittel, kein Ersatz", [("note", "<p><strong>White Cane ersetzt weder den Langstock noch den Blindenführhund noch ein Orientierungs- und Mobilitätstraining. Es ist kein Medizinprodukt und kein Sicherheitssystem.</strong></p><p>Die App erkennt möglicherweise nicht jedes Hindernis, jede Stufe, jedes Loch oder jede andere Gefahr und kann sich irren – besonders im Dunkeln, bei grellem Sonnenlicht, an Glas, Spiegeln und dünnen oder sich bewegenden Gegenständen, bei schneller Bewegung oder wenn das Telefon nicht nach vorn zeigt. Nutze sie immer zusammen mit Stock oder Hund und deinem eigenen Urteil und beachte die Verkehrsregeln.</p>")]),
+            ("Zweck", ["Ottilia ist ein Hilfsmittel, das mit LiDAR und Kamera des iPhone den Raum vor der Person beschreibt: Entfernungen, Gegenstände, Stufen und Text. Es ist für blinde und sehbehinderte Menschen als Ergänzung zu ihren üblichen Hilfsmitteln gedacht."]),
+            ("Ein Hilfsmittel, kein Ersatz", [("note", "<p><strong>Ottilia ersetzt weder den Langstock noch den Blindenführhund noch ein Orientierungs- und Mobilitätstraining. Es ist kein Medizinprodukt und kein Sicherheitssystem.</strong></p><p>Die App erkennt möglicherweise nicht jedes Hindernis, jede Stufe, jedes Loch oder jede andere Gefahr und kann sich irren – besonders im Dunkeln, bei grellem Sonnenlicht, an Glas, Spiegeln und dünnen oder sich bewegenden Gegenständen, bei schneller Bewegung oder wenn das Telefon nicht nach vorn zeigt. Nutze sie immer zusammen mit Stock oder Hund und deinem eigenen Urteil und beachte die Verkehrsregeln.</p>")]),
             ("Voraussetzungen", ["Die App funktioniert nur auf iPhones mit LiDAR-Scanner. Auf anderen Geräten funktioniert sie nicht."]),
             ("Freiwillige Beiträge", ["Die App ist kostenlos. Beiträge zur Entwicklung sind freiwillig, schalten nichts frei, und die App funktioniert ohne sie vollständig. Zahlungen und etwaige Erstattungen richten sich nach den Regeln des App Store."]),
             ("Erlaubte Nutzung", ["Du darfst die App für deine eigenen Zwecke nutzen. Du darfst sie oder Teile davon ohne Zustimmung des Betreibers nicht weiterverbreiten, verkaufen oder verändern, außer die Lizenzen in Abschnitt 7 erlauben es."]),
-            ("Software Dritter", ["Die App enthält Komponenten anderer Autoren unter eigenen Lizenzen (etwa React Native und das Objekterkennungsmodell RF-DETR). Ihre Liste und Lizenzen findest du in der App unter „Über die App“ und in den iOS-Einstellungen › White Cane › Lizenzen."]),
+            ("Software Dritter", ["Die App enthält Komponenten anderer Autoren unter eigenen Lizenzen (etwa React Native und das Objekterkennungsmodell RF-DETR). Ihre Liste und Lizenzen findest du in der App unter „Über die App“ und in den iOS-Einstellungen › Ottilia › Lizenzen."]),
             ("Verfügbarkeit", ["Die App wird so bereitgestellt, wie sie ist. Der Betreiber garantiert weder ununterbrochene Verfügbarkeit noch fehlerfreien Betrieb, genaue Erkennung oder eine Weiterentwicklung."]),
             ("Haftungsbeschränkung", ["Soweit gesetzlich zulässig, haftet der Betreiber nicht für Personen- oder Sachschäden im Zusammenhang mit der Nutzung der App, insbesondere nicht für Schäden, weil man sich auf ihre Ansagen verlassen hat oder weil sie vor etwas nicht gewarnt hat."]),
             ("Datenschutz", ["Die App erhebt keine personenbezogenen Daten. Einzelheiten in der <a href=\"privacy.html#de\">Datenschutzerklärung</a>."]),

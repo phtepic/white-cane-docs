@@ -4,9 +4,9 @@ T = {
     "skip": "Przejdź do treści",
     "index": {
         "support": "Pomoc",
-        "what_h": "Co robi White Cane",
+        "what_h": "Co robi Ottilia",
         "what": [
-            "White Cane opisuje przestrzeń przed tobą za pomocą LiDAR-u i aparatu iPhone’a. Jest przeznaczona dla osób niewidomych i słabowidzących jako uzupełnienie białej laski lub psa przewodnika.",
+            "Ottilia opisuje przestrzeń przed tobą za pomocą LiDAR-u i aparatu iPhone’a. Jest przeznaczona dla osób niewidomych i słabowidzących jako uzupełnienie białej laski lub psa przewodnika.",
             ("ul", [
                 "<strong>Laska z dźwięku i wibracji</strong> – ton mówi, jak daleko jest to, na co wskazuje telefon; wibracje rosną, gdy się zbliżasz.",
                 "<strong>Ostrzeżenia</strong> przed stopniem w dół, schodami, dziurą lub uskokiem – o każdym miejscu raz.",
@@ -29,21 +29,21 @@ T = {
         "req": "iPhone ze skanerem LiDAR: iPhone 12 Pro do 18 Pro, łącznie z modelami Pro Max. Na innych iPhone’ach aplikacja nie działa.",
         "faq_h": "Częste pytania",
         "faq": [
-            ("Jak zmienić język?", "Aplikacja mówi w języku telefonu. Inny język wybierzesz w Ustawieniach iOS › White Cane › Język."),
-            ("Aplikacja mówi, że nie ma dostępu do aparatu.", "Zezwól na niego w Ustawieniach iOS › White Cane › Aparat."),
+            ("Jak zmienić język?", "Aplikacja mówi w języku telefonu. Inny język wybierzesz w Ustawieniach iOS › Ottilia › Język."),
+            ("Aplikacja mówi, że nie ma dostępu do aparatu.", "Zezwól na niego w Ustawieniach iOS › Ottilia › Aparat."),
             ("Ton laski się opóźnia.", "Słuchawki bezprzewodowe trochę opóźniają dźwięk. Lepsze są słuchawki z przewodnictwem kostnym lub przewodowe."),
             ("Telefon się nagrzewa i szybko rozładowuje.", "Aparat i LiDAR pracują cały czas. Gdy nie potrzebujesz aplikacji, wstrzymaj ją przesunięciem w dół – wyłączy też aparat. Przy przegrzaniu aplikacja sama ograniczy pracę i to powie."),
         ],
-        "notice": "<strong>Ważne:</strong> White Cane jest pomocą. Nie zastępuje białej laski ani psa przewodnika i może nie wykryć każdej przeszkody, stopnia czy dziury – zwłaszcza w ciemności, w ostrym słońcu, przy szkle i cienkich przedmiotach. Zawsze polegaj też na lasce i własnym osądzie.",
+        "notice": "<strong>Ważne:</strong> Ottilia jest pomocą. Nie zastępuje białej laski ani psa przewodnika i może nie wykryć każdej przeszkody, stopnia czy dziury – zwłaszcza w ciemności, w ostrym słońcu, przy szkle i cienkich przedmiotach. Zawsze polegaj też na lasce i własnym osądzie.",
         "docs_h": "Dokumenty",
         "contact_h": "Kontakt",
         "contact": "Błąd, pytanie lub pomysł? Napisz na {email}.",
     },
     "privacy": {
         "title": "Polityka prywatności",
-        "meta": "Aplikacja White Cane · obowiązuje od 1 grudnia 2026 · kontakt: {email}",
+        "meta": "Aplikacja Ottilia · obowiązuje od 1 grudnia 2026 · kontakt: {email}",
         "sections": [
-            ("Podsumowanie", ["White Cane nie zbiera, nie przechowuje ani nie wysyła żadnych danych osobowych. Nie wymaga rejestracji ani konta i do działania nie potrzebuje internetu. Wszystko, co widzi aparat i LiDAR, jest przetwarzane w telefonie i nigdzie nie jest wysyłane."]),
+            ("Podsumowanie", ["Ottilia nie zbiera, nie przechowuje ani nie wysyła żadnych danych osobowych. Nie wymaga rejestracji ani konta i do działania nie potrzebuje internetu. Wszystko, co widzi aparat i LiDAR, jest przetwarzane w telefonie i nigdzie nie jest wysyłane."]),
             ("Aparat i LiDAR", [
                 "Aplikacja używa aparatu i skanera LiDAR, aby mierzyć odległości, rozpoznawać przedmioty i powierzchnie oraz odczytywać tekst. Obraz i głębia są przetwarzane na bieżąco w pamięci telefonu i od razu odrzucane. Aplikacja nie przechowuje ani nie wysyła zdjęć, rozpoznanych przedmiotów ani odczytanego tekstu.",
                 "Aplikacja zawiera ukryte narzędzie diagnostyczne przeznaczone dla jej autora. Na wyraźne polecenie zapisuje w telefonie krótkie nagranie głębi i obrazu; opuszcza ono telefon tylko wtedy, gdy użytkownik sam je udostępni. Zwykłe korzystanie z aplikacji go nie uruchamia.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Warunki korzystania",
-        "meta": "Aplikacja White Cane · obowiązuje od 1 grudnia 2026 · kontakt: {email}",
+        "meta": "Aplikacja Ottilia · obowiązuje od 1 grudnia 2026 · kontakt: {email}",
         "sections": [
             ("Akceptacja", ["Pobierając i używając aplikacji, akceptujesz te warunki. Jeśli się z nimi nie zgadzasz, nie korzystaj z aplikacji. Obowiązują również standardowe warunki licencyjne App Store."]),
-            ("Przeznaczenie", ["White Cane to pomoc, która za pomocą LiDAR-u i aparatu iPhone’a opisuje przestrzeń przed użytkownikiem: odległości, przedmioty, schody i tekst. Jest przeznaczona dla osób niewidomych i słabowidzących jako uzupełnienie ich zwykłych pomocy."]),
-            ("Pomoc, nie zastępstwo", [("note", "<p><strong>White Cane nie zastępuje białej laski, psa przewodnika ani szkolenia z orientacji przestrzennej. Nie jest wyrobem medycznym ani systemem bezpieczeństwa.</strong></p><p>Aplikacja może nie wykryć każdej przeszkody, stopnia, dziury lub innego zagrożenia i może się mylić – zwłaszcza w ciemności, w ostrym słońcu, przy szkle, lustrach oraz cienkich lub poruszających się przedmiotach, przy szybkim ruchu lub gdy telefon nie jest skierowany do przodu. Zawsze używaj jej razem z laską lub psem i własnym osądem oraz przestrzegaj przepisów ruchu drogowego.</p>")]),
+            ("Przeznaczenie", ["Ottilia to pomoc, która za pomocą LiDAR-u i aparatu iPhone’a opisuje przestrzeń przed użytkownikiem: odległości, przedmioty, schody i tekst. Jest przeznaczona dla osób niewidomych i słabowidzących jako uzupełnienie ich zwykłych pomocy."]),
+            ("Pomoc, nie zastępstwo", [("note", "<p><strong>Ottilia nie zastępuje białej laski, psa przewodnika ani szkolenia z orientacji przestrzennej. Nie jest wyrobem medycznym ani systemem bezpieczeństwa.</strong></p><p>Aplikacja może nie wykryć każdej przeszkody, stopnia, dziury lub innego zagrożenia i może się mylić – zwłaszcza w ciemności, w ostrym słońcu, przy szkle, lustrach oraz cienkich lub poruszających się przedmiotach, przy szybkim ruchu lub gdy telefon nie jest skierowany do przodu. Zawsze używaj jej razem z laską lub psem i własnym osądem oraz przestrzegaj przepisów ruchu drogowego.</p>")]),
             ("Wymagania", ["Aplikacja działa tylko na iPhone’ach ze skanerem LiDAR. Na innych urządzeniach nie działa."]),
             ("Dobrowolne wsparcie", ["Aplikacja jest bezpłatna. Wsparcie rozwoju jest dobrowolne, niczego nie odblokowuje, a aplikacja działa bez niego w pełni. Płatności i ewentualne zwroty podlegają zasadom App Store."]),
             ("Zakres korzystania", ["Możesz używać aplikacji na własne potrzeby. Nie możesz jej ani jej części rozpowszechniać, sprzedawać ani modyfikować bez zgody operatora, chyba że pozwalają na to licencje wymienione w punkcie 7."]),
-            ("Oprogramowanie firm trzecich", ["Aplikacja zawiera komponenty innych autorów na ich własnych licencjach (np. React Native i model rozpoznawania przedmiotów RF-DETR). Ich lista i licencje znajdują się w aplikacji na ekranie O aplikacji oraz w Ustawieniach iOS › White Cane › Licencje."]),
+            ("Oprogramowanie firm trzecich", ["Aplikacja zawiera komponenty innych autorów na ich własnych licencjach (np. React Native i model rozpoznawania przedmiotów RF-DETR). Ich lista i licencje znajdują się w aplikacji na ekranie O aplikacji oraz w Ustawieniach iOS › Ottilia › Licencje."]),
             ("Dostępność", ["Aplikacja jest udostępniana w stanie, w jakim jest. Operator nie gwarantuje nieprzerwanej dostępności, bezbłędnego działania, dokładności rozpoznawania ani dalszego rozwoju."]),
             ("Ograniczenie odpowiedzialności", ["W zakresie dozwolonym przez prawo operator nie odpowiada za szkody na zdrowiu lub mieniu powstałe w związku z korzystaniem z aplikacji, w szczególności za szkody wynikające z polegania na jej komunikatach lub z tego, że przed czymś nie ostrzegła."]),
             ("Prywatność", ["Aplikacja nie zbiera żadnych danych osobowych. Szczegóły znajdziesz w <a href=\"privacy.html#pl\">polityce prywatności</a>."]),

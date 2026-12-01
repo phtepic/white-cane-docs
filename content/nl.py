@@ -4,9 +4,9 @@ T = {
     "skip": "Naar de inhoud",
     "index": {
         "support": "Ondersteuning",
-        "what_h": "Wat White Cane doet",
+        "what_h": "Wat Ottilia doet",
         "what": [
-            "White Cane beschrijft de ruimte voor je met de LiDAR en de camera van de iPhone. De app is bedoeld voor blinde en slechtziende mensen, als aanvulling op de witte stok of de geleidehond.",
+            "Ottilia beschrijft de ruimte voor je met de LiDAR en de camera van de iPhone. De app is bedoeld voor blinde en slechtziende mensen, als aanvulling op de witte stok of de geleidehond.",
             ("ul", [
                 "<strong>Een stok van geluid en trilling</strong> – de toon vertelt hoe ver weg datgene is waar de telefoon op richt; de trilling wordt sterker als je dichterbij komt.",
                 "<strong>Waarschuwingen</strong> voor een trede omlaag, een trap, een gat of een afgrond – op elke plek één keer.",
@@ -29,21 +29,21 @@ T = {
         "req": "Een iPhone met LiDAR-scanner: iPhone 12 Pro tot en met 18 Pro, inclusief de Pro Max-modellen. Op andere iPhones werkt de app niet.",
         "faq_h": "Veelgestelde vragen",
         "faq": [
-            ("Hoe verander ik de taal?", "De app spreekt de taal van de telefoon. Een andere kies je in iOS-instellingen › White Cane › Taal."),
-            ("De app zegt dat hij geen toegang tot de camera heeft.", "Sta die toe in iOS-instellingen › White Cane › Camera."),
+            ("Hoe verander ik de taal?", "De app spreekt de taal van de telefoon. Een andere kies je in iOS-instellingen › Ottilia › Taal."),
+            ("De app zegt dat hij geen toegang tot de camera heeft.", "Sta die toe in iOS-instellingen › Ottilia › Camera."),
             ("De toon van de stok loopt achter.", "Draadloze koptelefoons vertragen het geluid een beetje. Botgeleidings- of bedrade koptelefoons werken beter."),
             ("De telefoon wordt warm en de batterij loopt snel leeg.", "De camera en de LiDAR draaien de hele tijd. Als je de app niet nodig hebt, pauzeer hem door omlaag te vegen – dat zet ook de camera uit. Bij oververhitting verbruikt de app vanzelf minder en meldt hij dat."),
         ],
-        "notice": "<strong>Belangrijk:</strong> White Cane is een hulpmiddel. Het vervangt de witte stok of de geleidehond niet en merkt misschien niet elk obstakel, elke trede of elk gat op – vooral in het donker, in fel zonlicht, bij glas en bij dunne voorwerpen. Vertrouw altijd ook op je stok en je eigen oordeel.",
+        "notice": "<strong>Belangrijk:</strong> Ottilia is een hulpmiddel. Het vervangt de witte stok of de geleidehond niet en merkt misschien niet elk obstakel, elke trede of elk gat op – vooral in het donker, in fel zonlicht, bij glas en bij dunne voorwerpen. Vertrouw altijd ook op je stok en je eigen oordeel.",
         "docs_h": "Documenten",
         "contact_h": "Contact",
         "contact": "Een fout, een vraag of een idee? Schrijf naar {email}.",
     },
     "privacy": {
         "title": "Privacybeleid",
-        "meta": "App White Cane · geldig vanaf 1 december 2026 · contact: {email}",
+        "meta": "App Ottilia · geldig vanaf 1 december 2026 · contact: {email}",
         "sections": [
-            ("Samenvatting", ["White Cane verzamelt, bewaart en verstuurt geen persoonsgegevens. Er is geen registratie of account nodig en de app heeft geen internet nodig om te werken. Alles wat de camera en de LiDAR zien, wordt op de telefoon verwerkt en nergens heen gestuurd."]),
+            ("Samenvatting", ["Ottilia verzamelt, bewaart en verstuurt geen persoonsgegevens. Er is geen registratie of account nodig en de app heeft geen internet nodig om te werken. Alles wat de camera en de LiDAR zien, wordt op de telefoon verwerkt en nergens heen gestuurd."]),
             ("Camera en LiDAR", [
                 "De app gebruikt de camera en de LiDAR-scanner om afstanden te meten, voorwerpen en oppervlakken te herkennen en tekst te lezen. Beeld en diepte worden doorlopend in het geheugen van de telefoon verwerkt en meteen weggegooid. De app bewaart of verstuurt geen beelden, herkende voorwerpen of gelezen tekst.",
                 "De app bevat een verborgen hulpmiddel voor foutopsporing, bedoeld voor de ontwikkelaar. Op uitdrukkelijk verzoek slaat het een korte opname van diepte en beeld op de telefoon op; die verlaat de telefoon alleen als de gebruiker hem zelf deelt. Bij normaal gebruik van de app wordt het nooit gestart.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Gebruiksvoorwaarden",
-        "meta": "App White Cane · geldig vanaf 1 december 2026 · contact: {email}",
+        "meta": "App Ottilia · geldig vanaf 1 december 2026 · contact: {email}",
         "sections": [
             ("Aanvaarding", ["Door de app te downloaden en te gebruiken ga je akkoord met deze voorwaarden. Als je niet akkoord gaat, gebruik de app dan niet. Daarnaast gelden de standaardlicentievoorwaarden van de App Store."]),
-            ("Doel", ["White Cane is een hulpmiddel dat met de LiDAR en de camera van de iPhone de ruimte voor de gebruiker beschrijft: afstanden, voorwerpen, treden en tekst. Het is bedoeld voor blinde en slechtziende mensen, als aanvulling op hun gebruikelijke hulpmiddelen."]),
-            ("Een hulpmiddel, geen vervanging", [("note", "<p><strong>White Cane vervangt niet de witte stok, de geleidehond of een training in oriëntatie en mobiliteit. Het is geen medisch hulpmiddel en geen veiligheidssysteem.</strong></p><p>De app merkt misschien niet elk obstakel, elke trede, elk gat of ander gevaar op en kan zich vergissen – vooral in het donker, in fel zonlicht, bij glas, spiegels en dunne of bewegende voorwerpen, bij snelle bewegingen of als de telefoon niet naar voren wijst. Gebruik hem altijd samen met je stok of hond en je eigen oordeel, en houd je aan de verkeersregels.</p>")]),
+            ("Doel", ["Ottilia is een hulpmiddel dat met de LiDAR en de camera van de iPhone de ruimte voor de gebruiker beschrijft: afstanden, voorwerpen, treden en tekst. Het is bedoeld voor blinde en slechtziende mensen, als aanvulling op hun gebruikelijke hulpmiddelen."]),
+            ("Een hulpmiddel, geen vervanging", [("note", "<p><strong>Ottilia vervangt niet de witte stok, de geleidehond of een training in oriëntatie en mobiliteit. Het is geen medisch hulpmiddel en geen veiligheidssysteem.</strong></p><p>De app merkt misschien niet elk obstakel, elke trede, elk gat of ander gevaar op en kan zich vergissen – vooral in het donker, in fel zonlicht, bij glas, spiegels en dunne of bewegende voorwerpen, bij snelle bewegingen of als de telefoon niet naar voren wijst. Gebruik hem altijd samen met je stok of hond en je eigen oordeel, en houd je aan de verkeersregels.</p>")]),
             ("Vereisten", ["De app werkt alleen op iPhones met een LiDAR-scanner. Op andere apparaten werkt hij niet."]),
             ("Vrijwillige bijdragen", ["De app is gratis. Bijdragen aan de ontwikkeling zijn vrijwillig, ontgrendelen niets, en de app werkt zonder volledig. Betalingen en eventuele terugbetalingen volgen de regels van de App Store."]),
             ("Toegestaan gebruik", ["Je mag de app voor eigen gebruik gebruiken. Je mag hem of delen ervan niet verspreiden, verkopen of wijzigen zonder toestemming van de beheerder, tenzij de licenties in punt 7 dat toestaan."]),
-            ("Software van derden", ["De app bevat onderdelen van andere auteurs onder hun eigen licenties (zoals React Native en het objectherkenningsmodel RF-DETR). De lijst en licenties staan in de app op het scherm Over en in iOS-instellingen › White Cane › Licenties."]),
+            ("Software van derden", ["De app bevat onderdelen van andere auteurs onder hun eigen licenties (zoals React Native en het objectherkenningsmodel RF-DETR). De lijst en licenties staan in de app op het scherm Over en in iOS-instellingen › Ottilia › Licenties."]),
             ("Beschikbaarheid", ["De app wordt geleverd zoals hij is. De beheerder garandeert geen ononderbroken beschikbaarheid, foutloze werking, nauwkeurige herkenning of verdere ontwikkeling."]),
             ("Beperking van aansprakelijkheid", ["Voor zover de wet dat toestaat, is de beheerder niet aansprakelijk voor letsel of materiële schade in verband met het gebruik van de app, in het bijzonder door te vertrouwen op wat hij zegt of doordat hij ergens niet voor waarschuwde."]),
             ("Privacy", ["De app verzamelt geen persoonsgegevens. Zie het <a href=\"privacy.html#nl\">privacybeleid</a> voor details."]),

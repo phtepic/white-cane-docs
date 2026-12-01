@@ -4,9 +4,9 @@ T = {
     "skip": "Hoppa till innehållet",
     "index": {
         "support": "Support",
-        "what_h": "Vad White Cane gör",
+        "what_h": "Vad Ottilia gör",
         "what": [
-            "White Cane beskriver utrymmet framför dig med iPhonens LiDAR och kamera. Appen är gjord för blinda och synskadade, som komplement till den vita käppen eller ledarhunden.",
+            "Ottilia beskriver utrymmet framför dig med iPhonens LiDAR och kamera. Appen är gjord för blinda och synskadade, som komplement till den vita käppen eller ledarhunden.",
             ("ul", [
                 "<strong>En käpp av ljud och vibration</strong> – tonen berättar hur långt bort det telefonen pekar på är; vibrationen blir starkare när du kommer närmare.",
                 "<strong>Varningar</strong> för ett trappsteg nedåt, trappor, ett hål eller ett stup – en gång per plats.",
@@ -29,21 +29,21 @@ T = {
         "req": "En iPhone med LiDAR-skanner: iPhone 12 Pro till 18 Pro, inklusive Pro Max-modellerna. På andra iPhone-modeller fungerar appen inte.",
         "faq_h": "Vanliga frågor",
         "faq": [
-            ("Hur byter jag språk?", "Appen talar telefonens språk. Ett annat väljer du i iOS-inställningar › White Cane › Språk."),
-            ("Appen säger att den inte har åtkomst till kameran.", "Tillåt den i iOS-inställningar › White Cane › Kamera."),
+            ("Hur byter jag språk?", "Appen talar telefonens språk. Ett annat väljer du i iOS-inställningar › Ottilia › Språk."),
+            ("Appen säger att den inte har åtkomst till kameran.", "Tillåt den i iOS-inställningar › Ottilia › Kamera."),
             ("Käppens ton släpar efter.", "Trådlösa hörlurar fördröjer ljudet lite. Benledande eller trådbundna hörlurar fungerar bättre."),
             ("Telefonen blir varm och batteriet tar slut fort.", "Kameran och LiDAR är igång hela tiden. När du inte behöver appen kan du pausa den genom att svepa nedåt – då stängs även kameran av. Om telefonen blir överhettad drar appen själv ner effekten och säger det."),
         ],
-        "notice": "<strong>Viktigt:</strong> White Cane är ett hjälpmedel. Den ersätter inte den vita käppen eller ledarhunden och kanske inte märker varje hinder, trappsteg eller hål – särskilt i mörker, i starkt solljus, vid glas och med tunna föremål. Lita alltid även på din käpp och ditt eget omdöme.",
+        "notice": "<strong>Viktigt:</strong> Ottilia är ett hjälpmedel. Den ersätter inte den vita käppen eller ledarhunden och kanske inte märker varje hinder, trappsteg eller hål – särskilt i mörker, i starkt solljus, vid glas och med tunna föremål. Lita alltid även på din käpp och ditt eget omdöme.",
         "docs_h": "Dokument",
         "contact_h": "Kontakt",
         "contact": "Ett fel, en fråga eller en idé? Skriv till {email}.",
     },
     "privacy": {
         "title": "Integritetspolicy",
-        "meta": "Appen White Cane · gäller från 1 december 2026 · kontakt: {email}",
+        "meta": "Appen Ottilia · gäller från 1 december 2026 · kontakt: {email}",
         "sections": [
-            ("Sammanfattning", ["White Cane samlar inte in, lagrar eller skickar några personuppgifter. Den kräver ingen registrering eller något konto och behöver inget internet för att fungera. Allt som kameran och LiDAR ser behandlas på telefonen och skickas ingenstans."]),
+            ("Sammanfattning", ["Ottilia samlar inte in, lagrar eller skickar några personuppgifter. Den kräver ingen registrering eller något konto och behöver inget internet för att fungera. Allt som kameran och LiDAR ser behandlas på telefonen och skickas ingenstans."]),
             ("Kamera och LiDAR", [
                 "Appen använder kameran och LiDAR-skannern för att mäta avstånd, känna igen föremål och ytor och läsa text. Bild och djup behandlas löpande i telefonens minne och kastas direkt. Appen lagrar eller skickar inte bilder, igenkända föremål eller uppläst text.",
                 "Appen innehåller ett dolt felsökningsverktyg avsett för utvecklaren. På uttrycklig begäran sparar det en kort inspelning av djup och bild på telefonen; den lämnar telefonen bara om användaren själv delar den. Vanlig användning av appen startar det aldrig.",
@@ -76,15 +76,15 @@ T = {
     },
     "terms": {
         "title": "Användarvillkor",
-        "meta": "Appen White Cane · gäller från 1 december 2026 · kontakt: {email}",
+        "meta": "Appen Ottilia · gäller från 1 december 2026 · kontakt: {email}",
         "sections": [
             ("Godkännande", ["Genom att ladda ner och använda appen godkänner du dessa villkor. Om du inte godkänner dem, använd inte appen. Dessutom gäller App Stores standardlicensvillkor."]),
-            ("Syfte", ["White Cane är ett hjälpmedel som med iPhonens LiDAR och kamera beskriver utrymmet framför användaren: avstånd, föremål, trappsteg och text. Det är gjort för blinda och synskadade, som komplement till deras vanliga hjälpmedel."]),
-            ("Ett hjälpmedel, inte en ersättning", [("note", "<p><strong>White Cane ersätter inte den vita käppen, ledarhunden eller träning i orientering och förflyttning. Det är varken en medicinteknisk produkt eller ett säkerhetssystem.</strong></p><p>Appen kanske inte märker varje hinder, trappsteg, hål eller annan fara, och den kan ha fel – särskilt i mörker, i starkt solljus, vid glas, speglar och tunna eller rörliga föremål, vid snabba rörelser eller när telefonen inte pekar framåt. Använd den alltid tillsammans med din käpp eller hund och ditt eget omdöme, och följ trafikreglerna.</p>")]),
+            ("Syfte", ["Ottilia är ett hjälpmedel som med iPhonens LiDAR och kamera beskriver utrymmet framför användaren: avstånd, föremål, trappsteg och text. Det är gjort för blinda och synskadade, som komplement till deras vanliga hjälpmedel."]),
+            ("Ett hjälpmedel, inte en ersättning", [("note", "<p><strong>Ottilia ersätter inte den vita käppen, ledarhunden eller träning i orientering och förflyttning. Det är varken en medicinteknisk produkt eller ett säkerhetssystem.</strong></p><p>Appen kanske inte märker varje hinder, trappsteg, hål eller annan fara, och den kan ha fel – särskilt i mörker, i starkt solljus, vid glas, speglar och tunna eller rörliga föremål, vid snabba rörelser eller när telefonen inte pekar framåt. Använd den alltid tillsammans med din käpp eller hund och ditt eget omdöme, och följ trafikreglerna.</p>")]),
             ("Krav", ["Appen fungerar bara på iPhone med LiDAR-skanner. På andra enheter fungerar den inte."]),
             ("Frivilliga bidrag", ["Appen är gratis. Bidrag till utvecklingen är frivilliga, låser inte upp något, och appen fungerar fullt ut utan dem. Betalningar och eventuella återbetalningar följer App Stores regler."]),
             ("Tillåten användning", ["Du får använda appen för egna behov. Du får inte sprida, sälja eller ändra den eller delar av den utan den ansvariges medgivande, utom där licenserna i punkt 7 tillåter det."]),
-            ("Programvara från tredje part", ["Appen innehåller komponenter från andra upphovspersoner under deras egna licenser (som React Native och objektigenkänningsmodellen RF-DETR). Listan och licenserna finns i appen under Om appen och i iOS-inställningar › White Cane › Licenser."]),
+            ("Programvara från tredje part", ["Appen innehåller komponenter från andra upphovspersoner under deras egna licenser (som React Native och objektigenkänningsmodellen RF-DETR). Listan och licenserna finns i appen under Om appen och i iOS-inställningar › Ottilia › Licenser."]),
             ("Tillgänglighet", ["Appen tillhandahålls i befintligt skick. Den ansvarige garanterar inte oavbruten tillgänglighet, felfri funktion, korrekt igenkänning eller fortsatt utveckling."]),
             ("Ansvarsbegränsning", ["I den utsträckning lagen tillåter ansvarar den ansvarige inte för person- eller sakskador i samband med användning av appen, särskilt inte för skador som uppstått för att man litat på vad den säger eller för att den inte varnade för något."]),
             ("Integritet", ["Appen samlar inte in några personuppgifter. Se <a href=\"privacy.html#sv\">integritetspolicyn</a> för detaljer."]),
